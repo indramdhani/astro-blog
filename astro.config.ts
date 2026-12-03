@@ -3,6 +3,7 @@ import { defineConfig } from "astro/config";
 import mdx from "@astrojs/mdx";
 import { unified } from "@astrojs/markdown-remark";
 import sitemap from "@astrojs/sitemap";
+import tailwindcss from "@tailwindcss/vite";
 import rehypeSlug from "rehype-slug";
 import rehypeA11y from "./src/plugins/rehype-a11y.mjs";
 import rehypeAutolinkHeadings from "rehype-autolink-headings";
@@ -56,6 +57,7 @@ export default defineConfig({
 	],
 	prefetch: true,
 	vite: {
+		plugins: [tailwindcss()],
 		optimizeDeps: {
 			exclude: ["@resvg/resvg-js"],
 		},
