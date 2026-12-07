@@ -75,7 +75,7 @@ npm install --package-lock-only --ignore-scripts \
 npm ci --dry-run
 ```
 
-`--package-lock-only` only rewrites `package-lock.json`. `npm ci --dry-run` is a cheap check that the result is in sync. Rather than merge Dependabot's PRs one by one, I opened one PR with all five updates and a rebuilt lockfile.
+`--package-lock-only` only rewrites `package-lock.json`. `npm ci --dry-run` is a cheap check that the result is in sync. Rather than merge Dependabot's PRs one by one, I merged one PR with all five updates and a rebuilt lockfile. CI went green, and Dependabot closed its five PRs on its own.
 
 ## Five Lessons
 
