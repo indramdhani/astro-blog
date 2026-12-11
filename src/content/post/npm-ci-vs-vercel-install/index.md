@@ -7,7 +7,7 @@ tags:
   - "ci"
   - "dependabot"
   - "vercel"
-draft: true
+draft: false
 ---
 
 Dependabot opened five small patch PRs on this blog: postcss, the Astro group, fast-xml-parser, cross-spawn, and minimatch with typescript-eslint. Every Vercel preview came back Ready. In GitHub Actions they failed at the first real step, `npm ci`, and all five carry the same broken lockfile. These are my notes on why the two checks disagreed, and which one was telling the truth.
