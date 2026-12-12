@@ -1,4 +1,18 @@
-@tailwind base;
+@import "tailwindcss";
+/* Theme, dark mode and the typography plugin still come from the JS config */
+@config "../../tailwind.config.cjs";
+
+/* Tailwind 4 borders default to currentColor; keep the v3 gray-200 default */
+@layer base {
+	*,
+	::after,
+	::before,
+	::backdrop,
+	::file-selector-button {
+		border-color: var(--color-gray-200, currentColor);
+	}
+}
+
 @layer base {
 	:root {
 		color-scheme: light;
@@ -30,8 +44,6 @@
 		@apply mx-auto flex h-full max-w-3xl flex-col bg-bgColor px-8 pt-16 font-mono text-sm font-normal text-textColor antialiased;
 	}
 }
-@tailwind components;
-@tailwind utilities;
 
 /* Code blocks follow the site theme (Shiki dual themes) */
 .astro-code,
