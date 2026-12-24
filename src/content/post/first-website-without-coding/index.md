@@ -45,6 +45,7 @@ You don't need to learn coding, but these words come up often. Each one has a si
 - **Merge:** pressing the button that says "yes, use this change".
 - **Deploy:** putting the latest version of the site on the internet.
 - **Domain:** the address people type, like `semesta.dev`.
+- **Connector:** a link that lets Claude use one of your other apps, like Cloudflare, on your behalf.
 - **Preview:** a private test copy of your site where you can try a change before it goes live.
 
 ## Step 1: Write Down Your Idea
@@ -139,6 +140,33 @@ From now on, every change follows the same short loop:
 2. Check the pull request and the preview.
 3. Press **Merge**.
 4. Cloudflare updates the live site by itself within a few minutes.
+
+## Connect Your Other Apps to Claude
+
+Out of the box, Claude only knows what you type into the chat. A **connector** is like handing Claude a key to one of your other apps, so it can look things up there and, if you allow it, make changes for you. With the right connectors, Claude can check whether your Cloudflare site went live, or why a build failed, without you copying anything across.
+
+Connecting one takes about a minute:
+
+1. On claude.ai, go to **Customize**, then **Connectors**. You can also get there from any chat: press **+** in the message box, choose **Connectors**, then **Manage connectors**.
+2. Open the list of available connectors and search for the app, for example "Cloudflare", "Vercel" or "Supabase".
+3. Press **Connect** (on some screens it says **Connect to Claude**).
+4. A sign-in page for that app opens. Sign in with your account there, read what Claude is asking to see or do, and press the button to allow it.
+5. Back in Claude, the app now shows as **Connected** under your connectors.
+
+Then, in a chat:
+
+- **Check it's switched on.** Press **+** in the message box and choose **Connectors**. Each connected app has a switch; it has to be on for Claude to use it in that chat.
+- **Just ask.** "Is my site on Cloudflare up to date?" or "Why did my last deploy fail?" works fine.
+- **Say yes, or not.** Before Claude uses an app, it may ask your permission. **Allow once** lets it do that one thing; **Always allow** stops it asking next time. If you're unsure, choose Allow once.
+
+You stay in control afterwards too. Each connector has its own page under **Customize**, then **Connectors**, where you can choose which actions always need your approval, block an action completely, or press **Disconnect** to take the key back. Disconnecting doesn't delete your account with that app.
+
+Two tips from my own setup:
+
+- **Start with "look, don't touch".** When I connect Cloudflare, Vercel or Supabase, I mostly ask Claude to read and explain, and I make changes through a pull request I can review.
+- **Connect only what you use.** Fewer connectors means fewer keys handed out, and Claude picks the right tool more easily.
+
+GitHub works a little differently for Claude Code: you connect it the first time you open Claude Code and pick a repository, as in Step 4, so there's nothing extra to do here.
 
 ## When Your Site Needs to Remember Things
 
