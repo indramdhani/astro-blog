@@ -8,7 +8,7 @@ tags:
   - "supabase"
   - "claude-code"
   - "side-projects"
-draft: true
+draft: false
 ---
 
 The portfolio on [semesta.dev](https://semesta.dev) lists four small products: [Mainan](https://mainan.semesta.dev/), a set of learning games for kids; [Coding Game](https://kode.semesta.dev/), browser coding games for kids; [Direktori Wisata Keluarga](https://jalan2.semesta.dev/), a directory of family outings around Yogyakarta; and [Rak Buku](https://rakbuku.semesta.dev/), a home library with lending. All four are hobby projects, so the running cost has to stay close to zero. These are my notes on the stack behind them, how a change gets from an idea to production, and what bit me along the way.

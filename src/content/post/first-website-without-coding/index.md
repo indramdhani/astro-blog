@@ -8,7 +8,7 @@ tags:
   - "claude-code"
   - "cloudflare"
   - "github"
-draft: true
+draft: false
 ---
 
 I build small websites like [Mainan](https://mainan.semesta.dev/) and [Direktori Wisata Keluarga](https://jalan2.semesta.dev/) mostly by describing what I want and letting an AI assistant write the code. People often ask whether they could do the same without knowing how to code. For a simple site, the answer is yes. This guide explains, in plain words, which tools you need, how they fit together, and the steps from an idea to a site anyone can open.
