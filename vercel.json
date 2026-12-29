@@ -209,16 +209,6 @@
 			"permanent": true
 		},
 		{
-			"source": "/tags/versioning",
-			"destination": "/tags/notion/",
-			"permanent": true
-		},
-		{
-			"source": "/tags/versioning/",
-			"destination": "/tags/notion/",
-			"permanent": true
-		},
-		{
 			"source": "/tags/docs",
 			"destination": "/tags/notion/",
 			"permanent": true
