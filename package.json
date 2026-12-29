@@ -64,5 +64,13 @@
 		"commitizen": {
 			"path": "./node_modules/git-cz"
 		}
+	},
+	"overrides": {
+		"postcss-selector-parser": "^7.2.0",
+		"fflate": "^0.8.3",
+		"svgo": {
+			"css-select": "^7.0.0",
+			"css-what": "^8.1.0"
+		}
 	}
 }
